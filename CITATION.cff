@@ -1,19 +1,19 @@
 cff-version: 1.2.0
 message: "If you use these results or the programs, please cite them as below."
-title: "Parallel orientifold planes and classical de Sitter space: conditions on a general compact manifold"
+title: "Parallel orientifold planes and classical de Sitter space: conditions on a general compact manifold, and the role of the projection"
 authors:
   - family-names: Canli
     given-names: Arhan
     affiliation: Quantavane
     email: arhan@quantavane.com
-abstract: "Conditions on classical de Sitter solutions of type II supergravity with one set of parallel smeared O4-, O5- or O6-planes on a general compact six-manifold. With constant warp factor and dilaton and H wedge F_{6-p} transverse to the planes, or exact, there is no de Sitter solution, for any internal metric, if a closed manifold is transverse to the planes. Further results for planes along commuting isometries (p = 5 and p = 6), and a necessary condition on the curvature transverse to the planes. The estimate behind this result is due to D. Andriot and J. Blaback (arXiv:1609.00385), the necessary condition on group manifolds to D. Andriot (arXiv:1807.09698). Andriot's conjecture stays open on general compact manifolds."
-date-released: 2026-12-24
-version: "1.0"
+abstract: "Conditions on classical de Sitter solutions of type II supergravity with one set of parallel smeared O4-, O5- or O6-planes on a general compact six-manifold. With constant warp factor and dilaton and H wedge F_{6-p} transverse to the planes, or exact, there is no de Sitter solution, for any internal metric, if a closed manifold is transverse to the planes. For p = 5 a de Sitter solution needs a fibre bundle over the circle, for any metric and any fluxes. For p = 4 a formula of F. F. Gautason, D. Junghans and M. Zagermann (arXiv:1301.5647) implies that F_2 and H cannot both be exact. Further results for planes along commuting isometries (p = 5 and p = 6), and a necessary condition on the curvature transverse to the planes. Explicit fields for p = 4 and p = 5 show that the conjecture needs the orientifold projection; they are not orientifold solutions and do not contradict it. The estimate behind the result on transversals is due to D. Andriot and J. Blaback (arXiv:1609.00385), the necessary condition on group manifolds to D. Andriot (arXiv:1807.09698). Andriot's conjecture stays open on general compact manifolds."
+date-released: 2026-12-25
+version: "2.0"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-de-sitter-parallel-planes"
 preferred-citation:
   type: article
-  title: "Parallel orientifold planes and classical de Sitter space: conditions on a general compact manifold"
+  title: "Parallel orientifold planes and classical de Sitter space: conditions on a general compact manifold, and the role of the projection"
   authors:
     - family-names: Canli
       given-names: Arhan
