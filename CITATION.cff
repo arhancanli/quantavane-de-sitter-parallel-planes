@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these results or the programs, please cite them as below."
+title: "Parallel orientifold planes and classical de Sitter space: conditions on a general compact manifold"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+abstract: "Conditions on classical de Sitter solutions of type II supergravity with one set of parallel smeared O4-, O5- or O6-planes on a general compact six-manifold. With constant warp factor and dilaton and H wedge F_{6-p} transverse to the planes, or exact, there is no de Sitter solution, for any internal metric, if a closed manifold is transverse to the planes. Further results for planes along commuting isometries (p = 5 and p = 6), and a necessary condition on the curvature transverse to the planes. The estimate behind this result is due to D. Andriot and J. Blaback (arXiv:1609.00385), the necessary condition on group manifolds to D. Andriot (arXiv:1807.09698). Andriot's conjecture stays open on general compact manifolds."
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-de-sitter-parallel-planes"
+preferred-citation:
+  type: article
+  title: "Parallel orientifold planes and classical de Sitter space: conditions on a general compact manifold"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-de-sitter-parallel-planes"

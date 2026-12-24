@@ -1,0 +1,32 @@
+name: Paper
+on:
+  push:
+    paths: ['paper/**', '.github/workflows/paper.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# Compiles paper/main.tex and stops with an error if LaTeX fails or a reference is undefined. The PDF is kept as an artifact.
+jobs:
+  paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+        working-directory: paper
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install LaTeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends latexmk texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended lmodern
+      - name: Compile
+        run: latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
+      - name: No undefined references, list of wide lines
+        run: |
+          if grep -E "undefined (references|citations)|LaTeX Warning: (Reference|Citation)" main.log; then exit 1; fi
+          grep -E "^Overfull" main.log | head -40 || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: main-pdf
+          path: paper/main.pdf

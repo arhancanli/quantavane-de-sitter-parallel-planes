@@ -1,0 +1,45 @@
+name: Checks
+on:
+  push:
+    paths: ['programs/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# run_and_check.sh stops with an error if the program fails (pipefail) or if no line
+# of its whole output begins with the RESULT text that is given as first argument.
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numpy
+        run: python3 -m pip install numpy
+      - name: Curvature identity, rational arithmetic
+        run: |
+          ./run_and_check.sh "RESULT identity holds exactly for p = 3 to 7" python3 identity.py
+      - name: Curvature identity, control with one changed coefficient
+        run: |
+          ./run_and_check.sh "RESULT identity control: the identity fails, as it must" python3 identity.py wrong
+      - name: Quadratic form and determinants, rational arithmetic
+        run: |
+          ./run_and_check.sh "RESULT form is as stated and positive definite for p = 4 to 7" python3 quadratic_form.py
+      - name: Quadratic form, control with one changed coefficient
+        run: |
+          ./run_and_check.sh "RESULT form control: the terms with grad A do not cancel" python3 quadratic_form.py wrong
+      - name: Torus reductions, rational arithmetic, controls inside
+        run: |
+          ./run_and_check.sh "RESULT duality formulas hold exactly for m = 1, 2, 3, the other signs fail" python3 duality_a.py
+      - name: Torus reductions, form fields, separate code, floating point
+        run: |
+          ./run_and_check.sh "RESULT duality_b residuals below 1e-9, the control fails" python3 duality_b.py
+      - name: Left-invariant fields, floating point, controls inside
+        run: |
+          ./run_and_check.sh "RESULT invariant fields: all stated residuals below 1e-8, the controls fail" python3 invariant_fields.py

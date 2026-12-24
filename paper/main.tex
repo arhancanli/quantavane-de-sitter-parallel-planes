@@ -1,0 +1,225 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=2.1cm]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\La}{\Lambda}\newcommand{\Ric}{\mathrm{Ric}}\newcommand{\half}{\tfrac12}
+\newcommand{\tr}{\operatorname{tr}}\newcommand{\vol}{\mathrm{vol}}\newcommand{\diver}{\operatorname{div}}
+\newcommand{\Tpar}{T_\parallel}\newcommand{\Tperp}{T_\perp}\newcommand{\scal}{\mathrm{scal}}\newcommand{\dvol}{\mathrm{dvol}}
+\newcommand{\tch}{t_{\rm ch}}\newcommand{\RR}{\mathbb R}
+\title{\bf Parallel orientifold planes and classical de Sitter space:\\ conditions on a general compact manifold}
+\author{Arhan Canli\\ Quantavane\\ \texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 24 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Andriot conjectured in 2019 that type II supergravity has no classical de Sitter solution with one set of parallel O$p$-planes and D$p$-branes. The cases $p=4,5,6$ are open on general compact manifolds. We give conditions that need neither a group manifold nor constant fluxes.
+Let the sources be smeared, that is, let their densities be smooth functions, and let the warp factor and the dilaton be constant. Andriot and Bl{\aa}b\"ack showed that then the transverse part of $dF_{8-p}$ cannot vanish. If $H\wedge F_{6-p}$ is transverse to the planes, we find that $dF_{8-p}$ is transverse and has one sign, with a lower bound proportional to $\La$, and we draw the topological consequence: there is no de Sitter solution, for any internal metric, if a closed $(9-p)$-manifold is transverse to the planes. The same conclusion holds if $H\wedge F_{6-p}$ is exact. Under either condition this excludes, for example, products with the planes along one factor, and bundles with a section and the planes along the fibres.
+We also exclude O5-planes along two commuting isometries that span a constant area, with $H$-flux along the planes, for constant warp factor and dilaton and fields with the orientifold parity at every point, and O6-planes along three commuting isometries, with varying fields and smooth densities, if $F_2$ has no component along the planes where the O6-density is not zero; this is in substance the T-dual of the known theorem for O3-planes.
+A necessary condition known on group manifolds, that the space transverse to the planes is positively curved on average, is extended to minimal leaves in any metric and, for varying fields, to planes along the fibres of a Riemannian submersion.
+The conjecture itself stays open for $p=4,5,6$, and localised planes are not excluded.
+\end{abstract}
+
+\section{Introduction and results}
+We look for solutions of type IIA or IIB supergravity on a warped product of four-dimensional de Sitter space and a compact six-manifold $M$, with orientifold planes and D-branes that fill the four dimensions. Conjecture~1 of \cite{open} says: ``There is no classical de Sitter solution with parallel sources.'' Parallel means one set of O$p$/D$p$ with a single $p$ and common internal directions. For $p=3,7,8$ this is known, see \cite{AB} and the references there. For $p=4,5,6$ the conditions of \cite{AB,newc,open} leave a window. On group manifolds with constant fluxes, constant dilaton and no warping, the setting in which \cite{open} proposes to decide the conjecture, it holds for every $p$ \cite{GM}; for $p=6$ that proof uses a computer certificate. The review \cite{review} describes the state of the subject. Here $M$ is a general compact manifold.
+
+\paragraph{Notation.} The planes are tangent to a distribution $\Tpar\subset TM$ of rank $p-3$, and $\Tperp$ is its orthogonal complement, of rank $9-p$, with volume form $\vol_\perp$. ``Smeared'' means that the source densities are smooth functions on $M$; no symmetry is implied. A form on $M$ is \emph{transverse} if it vanishes whenever a vector of $\Tpar$ is inserted. The cosmological constant is defined by $R_{\mu\nu}=\La g_{\mu\nu}$, so de Sitter means $\La>0$. The equations are in Section~\ref{setting}.
+
+\begin{theorem}\label{T1} Let $dS_4\times M$, with $M$ compact, connected and oriented, be a solution with $\La>0$, constant warp factor $A$ and constant dilaton $\phi$. Let the only sources be smeared O$p$-planes of one charge sign, D$p$- and anti-D$p$-branes along $\Tpar$, for one $p\in\{4,5,6\}$. The metric of $M$ and the fluxes are arbitrary.
+
+(a) $\Tpar$ is integrable, and there is no closed $(9-p)$-manifold in $M$ orthogonal to $\Tpar$.
+
+(b) Suppose that $H\wedge F_{6-p}$ is transverse. Then
+\begin{equation}dF_{8-p}=\tau\,\vol_\perp\qquad\text{with}\qquad|\tau|\ \ge\ (p+1)\,\La\,e^{-\phi-2A}\quad\text{at every point.}\label{tau}\end{equation}
+Hence no closed $(9-p)$-manifold, embedded or immersed, is transverse to the planes; there is no closed $(p-3)$-form on $M$ that is nowhere zero on $\Tpar$; and if the planes are the fibres of a bundle $M\to B$, the class of the fibre in $H_{p-3}(M;\RR)$ is zero.
+
+(c) The three topological conclusions of (b) also hold if $H\wedge F_{6-p}$ is exact instead of transverse; for example if $H=dB$ with a global two-form $B$, or if $p=5$ and the first Betti number of $M$ is zero.\end{theorem}
+\noindent So under the assumption of (b) or (c) there is no such de Sitter solution on a product $M=N_\parallel\times B$ with the planes along $N_\parallel$, or on a bundle with a section and the planes along the fibres, whatever the metric is. The estimate behind (\ref{tau}) is a pointwise form of a result of Andriot and Bl{\aa}b\"ack \cite[(4.3)--(4.6)]{AB}, who conclude that there is no smeared de Sitter vacuum if the transverse part of $dF_{8-p}$ vanishes. They also show, for $e^\phi=g_se^{(p-3)A}$ and with warping, that $\Tperp$ cannot be integrable \cite[after (4.36)]{AB}; this already excludes \emph{product metrics}. In their footnote~4 they mention the integration over the transverse subspace instead of $M$ as a possibility. What we add is the topological conclusion, which does not see the metric. It is the usual argument that a foliation with an exact transverse volume form has no closed transversal, see \cite{Su}.
+
+\paragraph{When is $H\wedge F_{6-p}$ transverse?} If all fields have, at every point, the parity that the orientifold projection gives to constant fields, then this always holds for $p=4$; for $p=5$ it means $H_2\wedge F_1=0$, and for $p=6$, where $\La>0$ needs $F_0\ne0$, it means $H_2=0$. Here $H_2$ is the part of $H$ with two legs along the planes. For fields that vary, this parity is an assumption: the involution only relates the fields at a point and at its image \cite[footnote~5]{AB}.
+
+\begin{theorem}\label{T2} Let $p=5$, let $A$ and $\phi$ be constant and let the only sources be smeared O5-planes of one charge sign, D5- and anti-D5-branes. Let $K_1,K_2$ be commuting Killing fields of $M$, linearly independent at every point, that span $\Tpar$ and preserve $H$ and all $F_q$, and let the area $|K_1\wedge K_2|$ be constant. Let the fluxes have the orientifold parity at every point. Then $\La\le0$.\end{theorem}
+\noindent Here $H(K_1,K_2,\cdot)$ may be non-zero and may have periods. This is the case that the erratum of \cite{AB} leaves open in their no-go theorem (4.30). If there are periods, a T-duality along $K_1,K_2$ to O3-planes does not lead to an ordinary geometry; the proof below does not use T-duality.
+
+\begin{theorem}\label{T3} Let $p=6$ and let $K_1,K_2,K_3$ be commuting Killing fields of $M$, linearly independent at every point, that span $\Tpar$ and preserve $A$, $\phi$, $H$ and all $F_q$. $A$, $\phi$, the fluxes and the metric may vary. Let the only sources be O6-planes of one charge sign, D6- and anti-D6-branes along $\Tpar$ without world-volume flux, with smooth densities; so $F_0$ is constant, and $F_4$, $H$ and the $H$ equation have no sources. Suppose that the density of the O6-planes is zero wherever some $F_2(K_a,K_b)\neq0$. Then $\La\le0$.\end{theorem}
+\noindent The last condition is natural: $F_2$ is odd under the involution of the O6-planes, so $F_2(K_a,K_b)=0$ on a fixed plane. There is no condition on $H$. Without $H$ along the planes, for $e^\phi=g_se^{3A}$ and $|K_1\wedge K_2\wedge K_3|$ a constant multiple of $e^{3A}$, the result is contained in \cite[(4.30) and erratum]{AB}. In substance the theorem is the T-dual of the theorem for O3-planes \cite[(4.31), (4.32)]{AB}, which rests on the identity of \cite{GKP}; the step that makes this possible for every $H$ is that $F_2(K_a,K_b)/F_0$ is a global potential for the flux along the planes, so that the T-dual space has no monodromy.
+
+The third result is a necessary condition. For an orthonormal frame $e_i$ of $\Tperp$ let $K(e_i,e_j)$ be the sectional curvatures of $M$, $C$ the $\Tpar$-valued two-form $C(X,Y)=-[X,Y]_\parallel$ on $\Tperp$, and $S$ the $\Tpar$-valued symmetric form $S(X,Y)=\half(\nabla_XY+\nabla_YX)_\parallel$. Put
+\begin{equation}\scal_\perp=\textstyle\sum_{i\ne j}K(e_i,e_j)+\tfrac32|C|^2-|S|^2+|\tr S|^2 .\label{scalperp}\end{equation}
+This is the scalar curvature of $B$ if the planes are the fibres of a Riemannian submersion $M\to B$ ($S=0$), and the scalar curvature of the leaves of $\Tperp$ if $\Tperp$ is integrable ($C=0$).
+\begin{proposition}\label{P4} Let the sources be as in Theorem \ref{T1}, let $\La>0$, and let $H$ have no component with three legs along the planes (which matters only for $p=6$).
+
+(a) If $A,\phi$ are constant and the leaves of $\Tpar$ are minimal, then $\int_M\scal_\perp\,\dvol\ \ge\ 2\La e^{-2A}\,\vol(M)$.
+
+(b) Let $M\to B$ be a Riemannian submersion with metric $g_B$ on $B$, let the planes be its fibres, and let $A$, $\phi$ and a function $v>0$ be functions on $B$ such that the mean curvature vector of the fibres is $-\nabla\log v$. Put $\sigma=(10A-5\phi+3\log v)/(2(8-p))$ and $\hat g=e^{2\sigma}g_B$. Then
+\begin{equation}\int_Be^{A+\sigma}\,\scal(\hat g)\,\dvol_{\hat g}\ \ge\ 2\La\int_Be^{-(A+\sigma)}\,\dvol_{\hat g}\ >\ 0 .\label{main2}\end{equation}
+
+(c) If in (b) $A$ is constant, then $B$ has a metric of positive scalar curvature.\end{proposition}
+\noindent On group manifolds with constant fluxes (a) is due to Andriot \cite[(3.11), (3.12)]{newc}: in his notation $\scal_\perp=\lambda\,|f^\parallel{}_{\perp\perp}|^2$. In (b), $v$ is a constant multiple of the volume of the fibre. In the ansatz $g=e^{2A}g_\parallel+e^{-2A}g_0$, $e^\phi=g_se^{(p-3)A}$ of \cite{BDJ,AB}, with fibres of constant volume in $g_\parallel$, one finds $\sigma=A$ and $\hat g=g_0$ up to constants. So with smooth densities $g_0$ cannot be flat, Ricci-flat or of non-positive scalar curvature. By (c), $B$ is not a torus, for $p=5$ not a K3 surface, and for $p=6$ not a hyperbolic three-manifold \cite{SY,GL,Li}. For $p=4$ parts (b) and (c) are not needed: there $v$ times the unit vector along the fibres is a Killing field, and for smooth densities \cite[Section~14]{GM} excludes $\La>0$.
+
+\paragraph{Relation to the conjecture.} For general compact $M$ and $p=4,5,6$ the conjecture stays open, also with constant $A$ and $\phi$. Section \ref{open} lists what is covered.
+
+\section{Setting}\label{setting}
+The metric in string frame is $e^{2A}g_4+g$ with $\Ric(g_4)=\La g_4$. $H$ and $F_q$ ($0\le q\le6$; $q$ even in IIA, odd in IIB) are forms on the compact connected oriented manifold $(M,g)$; external fluxes are written as their duals. If there are O-planes, $M$ is the covering space on which the involution acts. Put $E_q=e^\phi F_q$, $w=e^{4A-2\phi}$, $Lf=w^{-1}\diver(w\nabla f)$, $\Ric_w=\Ric-\nabla^2\log w$. The square $|\cdot|^2$ of a form is the sum of the squares of its components with increasing indices in an orthonormal frame. Let $t$ be $e^\phi$ times the total tension density, counted positive for O-planes and negative for D- and anti-D-branes. Then, for $|X|=1$ and with $X_\parallel$ the part of $X$ in $\Tpar$,
+\begin{align}
+&4LA=4\La e^{-2A}-t+\textstyle\sum|E_q|^2,\qquad 4L\phi=-2|H|^2+\sum(5-q)|E_q|^2-(p-3)\,t,\label{eq}\\
+&\Ric_w(X,X)=4(XA)^2+\half|\iota_XH|^2+\half\textstyle\sum|\iota_XE_q|^2+\half t\,|X_\parallel|^2-\tfrac14\big(t+\sum|E_q|^2\big),\label{Ein}\\
+&dF_{8-p}-H\wedge F_{6-p}=\epsilon\,e^{-\phi}\,\tch\,\vol_\perp,\qquad dF_q=H\wedge F_{q-2}\ (q\ne8-p),\qquad dH=0,\label{BI}
+\end{align}
+with $\epsilon=\pm1$. The charge density $\tch$ equals $t$ for O-planes and D-branes and $-t=|t|$ for anti-D-branes; so $\tch\ge t$. There are no NS5-branes or Kaluza--Klein monopoles, and the branes carry no world-volume flux. A second index counts legs along the planes: $E_{q,k}$, $H_k$ have $k$ legs in $\Tpar$. The orientifold parity of a constant field allows $H_0,H_2$ and $F_{8-p-2j,k}$ with $8-p-2j-k\equiv 9-p+j$ mod 2.
+
+If $A$ and $\phi$ are constant, the left-hand sides of (\ref{eq}) are zero, and we absorb $A$ in $g_4$, so $A=0$. The combination $\frac{p+1}4\,$(first)$\,-\,\frac14\,$(second) of (\ref{eq}) is
+\begin{equation}t=(p+1)\La+\half|H|^2+\textstyle\sum_q\frac{p+q-4}4\,|E_q|^2 .\label{t}\end{equation}
+This is \cite[(4.3)]{AB} in our notation. For $p=4,5,6$ all coefficients are $\ge0$, and that of $|E_{6-p}|^2$ is $\half$.
+
+\section{Transversals: proof of Theorem \ref{T1}}
+\emph{(a)} By (\ref{t}), $\tch\ge t\ge(p+1)\La>0$. The form $\beta=e^{-\phi}\tch\,\vol_\perp$ is closed, because $d(dF_{8-p}-H\wedge F_{6-p})=H\wedge dF_{6-p}=H\wedge H\wedge F_{4-p}=0$. The kernel of a closed, nowhere vanishing, decomposable form is integrable, and the kernel of $\beta$ is $\Tpar$. Let $N$ be a closed manifold of dimension $9-p$ orthogonal to $\Tpar$. By (\ref{BI}), $\beta$ orients $\Tperp$ and hence $N$. The three legs of $H$ and the $6-p$ legs of $F_{6-p}$ fill the tangent space of $N$, so by the Cauchy--Schwarz inequality for complementary components
+\begin{equation}\big|(H\wedge E_{6-p})|_N\big|\ \le\ |H|\,|E_{6-p}|\ \le\ \half|H|^2+\half|E_{6-p}|^2\ \le\ t-(p+1)\La .\label{CS}\end{equation}
+Hence $\epsilon e^\phi dF_{8-p}|_N=\big(\epsilon H\wedge E_{6-p}+\tch\vol_\perp\big)|_N\ge(p+1)\La\,\vol_N$. But $\int_NdF_{8-p}=0$, a contradiction.
+
+\emph{(b)} If $H\wedge F_{6-p}$ is transverse, it is a multiple of $\vol_\perp$, and (\ref{CS}) holds on $\Tperp$ at every point of $M$. So $dF_{8-p}=\tau\vol_\perp$ with $\epsilon e^\phi\tau\ge\tch-t+(p+1)\La\ge(p+1)\La$, which is (\ref{tau}). Let $f:N\to M$ be an immersion of a closed $(9-p)$-manifold transverse to $\Tpar$. Then $f^*(\tau\vol_\perp)$ is nowhere zero, so $N$ is orientable, and $\int_Nf^*dF_{8-p}=0$ is a contradiction. If $\Omega$ is a closed $(p-3)$-form, then $\int_M\Omega\wedge dF_{8-p}=0$; if $\Omega$ is nowhere zero on $\Tpar$, then $\Omega\wedge\tau\vol_\perp$ has one sign on the connected manifold $M$, a contradiction. If the planes are the fibres of $\pi:M\to B$, we may assume that the fibres are connected (otherwise replace $B$ by a finite covering). Then $\tau\vol_\perp$ is closed and transverse, so it is $\pi^*\beta_B$ with a nowhere vanishing top form $\beta_B$ on $B$. The integral $c$ of $\Omega$ over a fibre does not depend on the fibre, so $0=\int_M\Omega\wedge\pi^*\beta_B=\pm c\int_B\beta_B$ gives $c=0$ for every closed $\Omega$.
+
+\emph{(c)} If $H\wedge F_{6-p}=d\xi$, then $G=F_{8-p}-\xi$ satisfies $dG=\epsilon e^{-\phi}\tch\vol_\perp$ with $\tch\ge(p+1)\La$. Use $G$ instead of $F_{8-p}$ in (b). If $H=dB$, we can take $\xi=B\wedge F_{6-p}$ for $p=5,6$ and $\xi=B\wedge F_2-\half F_0\,B\wedge B$ for $p=4$, because $dF_2=F_0H$. If $p=5$ and the first Betti number is zero, the closed form $F_1$ is $d\chi$ with a function $\chi$, and $\xi=-\chi H$.\qed
+
+\paragraph{In words.} On a closed transversal the total charge has to be cancelled by $H\wedge F_{6-p}$. By (\ref{t}) the total tension density $t$ is everywhere larger than what a transverse $H\wedge F_{6-p}$ can cancel, by at least $(p+1)\La$. For $p=3$ the transversal is $M$ itself, and this is the known theorem. The compactness of $M$ is not used for the statement on $N$. If there are no O-planes, $t\le0$ and (\ref{t}) fails at once; this is the theorem of \cite{MN} for constant fields.
+
+\paragraph{Examples.} (i) $M=S^1\times B^5$, O4-planes along $S^1$, or $M=T^6$ with the planes along any constant distribution: a closed form is positive on the planes, so there is no de Sitter solution with constant $A$, $\phi$ and transverse $H\wedge F_{6-p}$, for any metric. For O5-planes along the $S^2$ of $S^2\times B^4$, where the first Betti number of $B^4$ is zero, nothing has to be assumed about the fluxes.
+(ii) $M=S^3\times T^3$. O6-planes along $S^3$ have the transversal $T^3$, and O6-planes along $T^3$ have the transversal $S^3$: both are excluded if $H_2=0$ or if $H$ is exact. For O4-planes along the Hopf circles of $S^3$ the theorem says nothing, because these circles are null-homologous.
+(iii) For a circle bundle over $B^5$ whose fibres are wrapped by O4-planes, under the assumption of (b), the Euler class has to be non-zero in $H^2(B;\RR)$.
+(iv) If the planes wrap the fibres of an $S^3$-bundle over a closed three-manifold ($p=6$), there is a section, because the obstructions lie in $H^{i+1}(B;\pi_i(S^3))$ with $i\le2$. So this case is excluded if $H_2=0$.
+(v) For $p=4$ with pointwise parity and constant $A,\phi$, a de Sitter solution needs a flow along the planes that preserves a volume form, is null-homologous, and has no closed cross-section.
+
+\paragraph{Varying $A$ and $\phi$.} The same proof works as long as $L\big((p+1)A-\phi\big)<(p+1)\La e^{-2A}$ everywhere, which small variations satisfy. Near a localised plane it fails, so the theorem is about smeared sources.
+
+\section{Two commuting isometries: proof of Theorem \ref{T2}}
+Suppose $\La>0$ and put $A=0$. The parity leaves $H_0$, $H_2$, $F_{1,0}$, $F_{3,1}$, $F_{5,2}$. Let $\Theta^1,\Theta^2$ be the one-forms with $\Theta^a(K_b)=\delta^a_b$ that vanish on $\Tperp$, $G_{ab}=g(K_a,K_b)$, $C^a=d\Theta^a$. Since $K_b$ preserves $\Theta^a$, $C^a$ is transverse. Put $|C|^2=G_{ab}\langle C^a,C^b\rangle$.
+
+\emph{Step 1: $h=H(K_1,K_2,\cdot)$ is a harmonic one-form with $h\wedge C^a=0$ and $h\wedge F_1=0$.} $K_1,K_2$ commute and preserve $H$, so $dh=0$. We have $H=H_0+h\wedge\Theta^1\wedge\Theta^2$, and $F_3=\Theta^a\wedge f_a$ with transverse $f_a$. The part of $dH=0$ with one leg along the planes gives $h\wedge C^a=0$. The part of (\ref{BI}) with two legs along the planes gives $h\wedge F_1=0$, since $dF_3=C^a\wedge f_a-\Theta^a\wedge df_a$. The $H$ equation is $\nabla^kH_{kab}=\langle E,\,e^a\wedge e^b\wedge E\rangle$ with $E=\sum E_q$. In the direction of $K_1\wedge K_2$ its right-hand side pairs $F_1$ with $\iota_{K_2}\iota_{K_1}F_3=0$, and $F_3$, which has one leg along the planes, with the transverse form $\iota_{K_2}\iota_{K_1}F_5$; so it is zero. For Killing fields $\nabla_iK_j=\half(dK^\flat)_{ij}$, and $dK_a^\flat=dG_{ab}\wedge\Theta^b+G_{ab}C^b$; therefore
+\[\diver h=\langle dK_1^\flat,\iota_{K_2}H\rangle-\langle dK_2^\flat,\iota_{K_1}H\rangle=G^{ab}\langle dG_{ab},h\rangle=\langle d\log\det G,h\rangle=0 ,\]
+because the area is constant.
+
+\emph{Step 2: curvature.} For commuting Killing fields
+\begin{equation}\Ric(K_a,K_b)=-\half\Delta G_{ab}+\half\langle dK_a^\flat,dK_b^\flat\rangle=-\half\Delta G_{ab}+\half G^{cd}\langle dG_{ac},dG_{bd}\rangle+\half G_{ac}G_{bd}\langle C^c,C^d\rangle.\label{KK}\end{equation}
+The trace is $-\half\Delta\log\det G+\half|C|^2=\half|C|^2$. The trace of (\ref{Ein}) along the planes, with $t=4\La+\sum|E_q|^2$, is therefore
+\begin{equation}\half|C|^2=2\La+|H_2|^2+\half|E_3|^2+|E_5|^2 .\label{par5}\end{equation}
+Where $h\ne0$ let $x=h/|h|$. Then $\iota_x$ keeps the norm of $H_2$ and, by Step 1, of $F_1$, so (\ref{Ein}) gives
+\begin{equation}\Ric(x,x)\ \ge\ \half|H_2|^2-\La-\half|E_3|^2-\half|E_5|^2 .\label{xx}\end{equation}
+
+\emph{Step 3: $h=0$.} For a unit vector $Y\in\Tperp$ we have $(\nabla_Yh)(K_a)=-h(\nabla_YK_a)=-\half G_{ab}C^b(Y,h)$. As $\nabla h$ is symmetric, these components occur twice, and $h\wedge C^a=0$ gives $|\iota_hC^a|=|h||C^a|$. So $|\nabla h|^2\ge\half|h|^2|C|^2$. Bochner's formula for the harmonic form $h$ with (\ref{par5}) and (\ref{xx}) gives
+\[0=\int_M|\nabla h|^2+\Ric(h,h)\ \ge\ \int_M|h|^2\big(\La+\tfrac32|H_2|^2+\half|E_5|^2\big),\]
+hence $h=0$ and $H_2=0$.
+
+\emph{Step 4.} The transverse part of (\ref{BI}) is now $\epsilon\tch\vol_\perp=C^a\wedge e^\phi f_a-H_0\wedge E_1$, so $t\le\tch\le|C||E_3|+|H_0||E_1|\le\half|C|^2+\half|E_3|^2+\half|H|^2+\half|E_1|^2$. With (\ref{par5}) this is $t\le2\La+|E_3|^2+|E_5|^2+\half|H|^2+\half|E_1|^2$, while (\ref{t}) for $p=5$ is $t=6\La+\half|H|^2+\half|E_1|^2+|E_3|^2+\frac32|E_5|^2$. The difference is $4\La+\half|E_5|^2\le0$, a contradiction.\qed
+
+If the area varies, Step 1 fails: $h$ is then coclosed only with respect to the weight $1/\det G$, and in Step 3 we find indefinite terms in the gradient of the area.
+
+\section{Three commuting isometries: proof of Theorem \ref{T3}}
+Suppose $\La>0$. If $\int$ is taken with $w\,\dvol$, (\ref{eq}) for $p=6$ gives $\int|E_0|^2=\int(6\La e^{-2A}+|H|^2+|E_4|^2+2|E_6|^2)>0$, so the constant $F_0$ is not zero. Put
+\begin{equation}b_{ab}=F_2(K_a,K_b)/F_0 .\label{b}\end{equation}
+The $K_a$ commute and preserve $F_2$, so $d(F_2(K_a,K_b))=\iota_{K_b}\iota_{K_a}dF_2=F_0\,H(K_a,K_b,\cdot)$; the source term is transverse and drops out. Thus $H(K_a,K_b,\cdot)=db_{ab}$ with global functions $b_{ab}$, and $H(K_1,K_2,K_3)=K_3(b_{12})=0$. If $F_2(K_a,K_b)=0$ for all $a,b$, for example if the O6-density is positive everywhere, then $R=v$ below, and the proof is the trace argument of \cite{AB}. In general we use T-duality along $K_1,K_2,K_3$. With $\Theta^a$, $C^a$, $G$ as before put
+\[X=G+b,\qquad v=(\det G)^{1/2},\qquad R=(\det X)^{1/2}=v\,(1+|b|^2)^{1/2},\qquad\phi'=\phi-\log R .\]
+
+\paragraph{The equation for $X$.} Write $H=H_0+H_a\wedge\Theta^a+\half db_{ab}\wedge\Theta^a\wedge\Theta^b$, $C_a=G_{ab}C^b$ and $E=\sum E_q$. Formula (\ref{KK}), (\ref{Ein}) and the $H$ equation give, for functions and forms preserved by the $K_a$,
+\begin{equation}\begin{aligned}LX_{ab}={}&(\nabla X\,G^{-1}\nabla X)_{ab}+\langle C_a-H_a,\,C_b+H_b\rangle\\&+\half|E|^2G_{ab}-\langle\iota_{K_a}E,\iota_{K_b}E\rangle+\langle E,K_a^\flat\wedge K_b^\flat\wedge E\rangle-\half t\,G_{ab}.\end{aligned}\label{LX}\end{equation}
+The symmetric part is (\ref{Ein}); the antisymmetric part is the $H$ equation, in which the terms with $C$ and $\nabla G$ come from $dK_a^\flat$ as in Step 1 of the last section.
+
+\paragraph{The dual fields.} Locally $M$ is $U\times\RR^3$. The dual space has one-forms $\Theta'_a$ with $d\Theta'_a=C'_a:=H_a+b_{ac}C^c$, which is closed because $dH=0$. Its fibre metric and $b$-field are $G'+b'=X^{-1}$. With $\hat b=\half b_{ab}\Theta^a\wedge\Theta^b$, $\hat b'=\half b'^{ab}\Theta'_a\wedge\Theta'_b$ let
+\[H'=H_0+C^a\wedge\Theta'_a+d\hat b',\qquad F'=e^{\hat b'}\!\int_\Theta e^{\Theta^a\wedge\Theta'_a}\,e^{-\hat b}\,F,\qquad E'=e^{\phi'}F' ,\]
+where $\int_\Theta$ takes the coefficient of $\Theta^1\wedge\Theta^2\wedge\Theta^3$. These are the known rules \cite{Bu,BHO,Ha,BEM}. As $H-d\hat b=H_0+C'_a\wedge\Theta^a$ and $d(\Theta^a\wedge\Theta'_a)=C^a\wedge\Theta'_a-C'_a\wedge\Theta^a$, the identity $dF=H\wedge F$ away from the sources goes over into $dF'=H'\wedge F'$. We need
+\begin{equation}\begin{aligned}\textstyle\sum|E'_q|^2&=\textstyle\sum|E_q|^2,\\L\log R&=\half\big(|H'|^2-|H|^2\big)+\tfrac14\textstyle\sum(5-q)\big(|E_q|^2-|E'_q|^2\big)-\tfrac t4\big(1+2v^2/R^2\big).\end{aligned}\label{dual}\end{equation}
+\emph{Proof.} $2L\log R=\tr X^{-1}LX-\tr X^{-1}\nabla XX^{-1}\nabla X$. Insert (\ref{LX}).
+
+(1) The terms with $\nabla X$ are $\tr X^{-1}\nabla X(G^{-1}-X^{-1})\nabla X$. The part of $|H|^2$ with two legs is $-\half\tr G^{-1}\nabla bG^{-1}\nabla b=\frac14\tr G^{-1}\nabla XG^{-1}\nabla X^T-\frac14\tr G^{-1}\nabla XG^{-1}\nabla X$. Now $G'^{-1}=X^TG^{-1}X=XG^{-1}X^T$ and $\nabla X^{-1}=-X^{-1}\nabla XX^{-1}$. The first trace is the same for the dual fields, and in the second $G^{-1}$ is replaced by $X^{-1}G'^{-1}X^{-1}=G^{-1}X^TX^{-1}=2X^{-1}-G^{-1}$. The difference, dual minus original, is $\tr X^{-1}\nabla X(G^{-1}-X^{-1})\nabla X$.
+
+(2) Let $P=C_\cdot+H_\cdot$ and $Q=C_\cdot-H_\cdot$ as columns, with lower indices. Then $C'_\cdot=XC-Q$, and the one-leg part $h'=C-b'C'$ of $H'$ satisfies $X^Th'=H_\cdot+GX^{-1}Q$. As $G'^{-1}=XG^{-1}X^T$, its norm is $|H_\cdot|^2+P^TX^{-1}Q$, and $P^TX^{-1}Q$ is the trace of $X^{-1}$ with the second term of (\ref{LX}).
+
+(3) RR fields. In an orthonormal frame of the fibre with $b=\beta\,e^1\wedge e^2$ the direction $e^3$ separates. In one direction without $b$, the map takes $u_0+u_1e$ to $u_1+u_0e'$. In the plane of $b$ it is a rotation on the span of $e^1,e^2$, and on $u_0+u_{12}\,e^1\wedge e^2$ it is $E'_0=(u_{12}-\beta u_0)/r$, $E'_{12}=-(u_0+\beta u_{12})/r$, $r^2=1+\beta^2$. So the map is orthogonal. Hence $\frac14\sum(5-q)(|E_q|^2-|E'_q|^2)=-\frac14\sum q(|E_q|^2-|E'_q|^2)$. This is equal to half the trace of $X^{-1}$ with the RR terms of (\ref{LX}): both are $\frac14(u_0^2-u_1^2)$ in the first case, $0$ on $e^1,e^2$, and $(u_0^2-u_{12}^2+2\beta u_0u_{12})/(2r^2)$ in the last.
+
+(4) $\tr X^{-1}G=1+2/(1+|b|^2)=1+2v^2/R^2$.\qed
+
+\paragraph{The current.} Put $a=e^{4A-\phi'}=e^{4A-\phi}R$. By (\ref{eq}) and (\ref{dual}), $4LA$ and $4L\phi'=4L\phi-4L\log R$ have the form (\ref{eq}) with $p=3$ in terms of $H'$, $E'$, up to the terms with $t$, and
+\[L\log a=4\La e^{-2A}+\half|H'|^2+\half|E'_3|^2+|E'_5|^2-\half t\Big(1+\frac{v^2}{R^2}\Big).\]
+In the dual Bianchi identity of $F'_5$ the source is found from $e^{\hat b'}\int_\Theta e^{\Theta^a\wedge\Theta'_a}e^{-\hat b}\,\vol_\perp$. Its coefficient of $\vol_\perp\wedge\Theta'_1\wedge\Theta'_2\wedge\Theta'_3$ is $\pm(1-|b|^2/(1+|b|^2))=\pm v^2/R^2$; the dual fibre has volume density $v/R^2$, and $e^{-\phi}=e^{-\phi'}/R$. So $dF'_5-H'\wedge F'_3=\epsilon' e^{-\phi'}\frac vR\,\tch\,\vol'_6$ with a fixed sign $\epsilon'$. Let $\vartheta$ be the one-form dual to $E'_5$, with the sign for which $w^{-1}\diver(wa\,\vartheta)=a\,(2\langle\nabla\log a,\vartheta\rangle-*'(H'\wedge E'_3)-\epsilon'\frac vR\tch)$. Then the vector field $\mathcal J=w(\nabla a-\epsilon' a\,\vartheta)$, of which only the part along $\Tperp$ matters, satisfies
+\begin{equation}\begin{aligned}\diver\mathcal J&=wa\,\big\{4\La e^{-2A}+\half\big|H'+\epsilon'*'E'_3\big|^2+|\nabla\log a-\epsilon'\vartheta|^2+s\big\},\\ s&=\tfrac vR\,\tch-\tfrac t2\big(1+v^2/R^2\big),\end{aligned}\label{J}\end{equation}
+up to the sign convention of $*'$ in the square. For O6-planes and D6-branes, $\tch=t$ and $s=-\frac t2(1-\frac vR)^2$. This is $\ge0$ for D6-branes, and zero for O6-planes where $b=0$. For anti-D6-branes $s=\frac{|t|}2(1+\frac vR)^2\ge0$. The part of $\mathcal J$ along $\Tperp$ is built from the global objects $K_a$, $b_{ab}$ and the fields, so it is a vector field on $M$, preserved by the $K_a$. Integration over $M$ gives $0\ge4\La\int wa\,e^{-2A}\,\dvol$, a contradiction.\qed
+
+\paragraph{Remarks.} The orbits of the $K_a$ need not be closed. For $M=S^3\times T^3$ with the planes along $T^3$ the theorem applies to fields that do not depend on $T^3$; for planes along $S^3$ it does not apply. D6-branes with world-volume flux are not covered. With localised sources (\ref{J}) shows only that $\La>0$ needs a positive flux of $\mathcal J$ into them, as in \cite[Section~14]{GM}.
+
+\section{The transverse curvature: proof of Proposition \ref{P4}}
+Let $\Tpar$ be integrable, with second fundamental form $I\!I$ and mean curvature vector $\kappa$. The formula of Walczak \cite{Wa} for two orthogonal distributions, which for $S=0$ is O'Neill's \cite{ON}, gives with (\ref{scalperp})
+\begin{equation}\tr_\perp\Ric=\scal_\perp-|C|^2+\diver(\kappa+\kappa_\perp)+|\kappa|^2-|I\!I|^2,\label{Wal}\end{equation}
+where $\kappa_\perp=\tr S$. Take the trace of (\ref{Ein}) over $\Tperp$ and add half of the first and a quarter of the second equation of (\ref{eq}). With $L$ on the left this is
+\begin{equation}\begin{aligned}\tr_\perp\Ric_w+2LA+L\phi=4|\nabla_{\!\perp}A|^2+2\La e^{-2A}-2t&+|H_0|^2+\half|H_1|^2-\half|H_3|^2\\&+\textstyle\sum_{q,k}\frac{q+p-2-2k}4\,|E_{q,k}|^2 .\end{aligned}\label{perp}\end{equation}
+The coefficient is $1$ for $E_{8-p,1}$ and $E_{6-p,0}$, $\frac32$ for $E_{8-p,0}$, and at least $\half$ for every other pair $(q,k)$ that exists for $p=4,5,6$. Write $E_{8-p,1}=\sum_ae^a\wedge f_a$ with an orthonormal frame $e^a$ of $\Tpar$. By (\ref{BI}), $-2t=4|t_{\overline{\rm D}}|-2\tch$ and $\tch\vol_\perp$ is $\epsilon$ times the transverse part of $\sum_a C^a\wedge f_a+e^\phi dF_{8-p,0}-H_0\wedge E_{6-p,0}$. The mixed terms complete two squares:
+\begin{equation}\begin{aligned}-2t&+|C|^2+|E_{8-p,1}|^2+|H_0|^2+|E_{6-p,0}|^2\\&=|C-\epsilon*_\perp\! f|^2+|H_0+\epsilon*_\perp\! E_{6-p,0}|^2+4|t_{\overline{\rm D}}|-2\epsilon\,e^\phi(dF_{8-p,0})_\perp,\end{aligned}\label{sq}\end{equation}
+up to orientation conventions for the signs inside the squares.
+
+\emph{(a)} With constant $A$, $\phi$ the distribution $\Tpar$ is integrable by Theorem \ref{T1}(a). As $\kappa=0$, the integral of $(dF_{8-p,0})_\perp$ is $\pm\int F_{8-p,0}\wedge d\vol_\parallel=0$: the terms of $d\vol_\parallel$ have two transverse legs, and the wedge product would have $10-p$ of them. So (\ref{Wal}), (\ref{perp}), (\ref{sq}) integrate to
+\begin{equation}\int_M\scal_\perp=\int_M\Big\{2\La+|C-\epsilon*_\perp\!f|^2+|H_0+\epsilon*_\perp\! E_{6-p,0}|^2+|I\!I|^2+\half|H_1|^2+\tfrac32|E_{8-p,0}|^2+4|t_{\overline{\rm D}}|+\dots\Big\},\label{a}\end{equation}
+where the dots are the other fluxes with coefficients $\ge\half$. On group manifolds this is \cite[(3.11)]{newc}.
+
+\emph{(b)} Now $S=0$. Put $l=\log v$, $n=9-p$, $m=p-3$. On functions of $B$ one has $\Delta_M=\Delta_B+\langle\nabla l,\nabla\cdot\rangle$, and $\kappa=-\nabla l$, so $\diver\kappa+|\kappa|^2=-\Delta_Bl$. Let $\theta$ be the transverse one-form dual to $E_{8-p,0}$, which may vary along the fibres, and $\diver_B\theta=\diver_M\theta-\langle\nabla l,\theta\rangle$, with $e^\phi(dF_{8-p,0})_\perp=-(\diver_B\theta-\langle\nabla\phi,\theta\rangle)$. Multiply (\ref{perp}) by $\psi=e^{6A-5\phi/2}v^{1/2}$ and integrate over $M$. Put $\log a_1=4A-\phi+l$. Then $\nabla(\log\psi+l+\phi)=\frac32\nabla\log a_1$, so after an integration by parts the terms with $\theta$ are $\psi\big(\frac32|\theta|^2-3\epsilon\langle\theta,\nabla\log a_1\rangle\big)=\frac32\psi\big(|T|^2-|\nabla\log a_1|^2\big)$ with $T=\epsilon\theta-\nabla\log a_1$. In terms of $\hat g$,
+\[\scal(g_B)=e^{2\sigma}\scal(\hat g)+2(n-1)\Delta_B\sigma+(n-1)(n-2)|\nabla\sigma|^2 ,\]
+and $2(n-1)\sigma=10A-5\phi+3l$ by the choice of $\sigma$. The second derivatives that remain are $\Delta_B(10A-5\phi+3l)-\Delta_B(4A-2\phi+l)+\Delta_B(2A+\phi)=2\Delta_B\log a_1$, which we integrate by parts again. What is left besides $\frac32|T|^2$ and the trace-free part of $I\!I$ is a quadratic form in $\nabla A,\nabla\phi,\nabla l$. With $F=\nabla(\phi-mA)$ and $G=\nabla(l-mA)$ all other terms cancel, and it is
+\begin{equation}\begin{gathered}\tfrac{13}{16}|F|^2+\tfrac{13}{16}|G|^2-\tfrac38\langle F,G\rangle\ (p=4),\qquad\tfrac43|F|^2+\half|G|^2-\langle F,G\rangle\ (p=5),\\\tfrac{19}8|F|^2+\tfrac{17}{24}|G|^2-\tfrac94\langle F,G\rangle\ (p=6),\end{gathered}\label{q}\end{equation}
+which is positive definite. So $\int_M\psi e^{2\sigma}\scal(\hat g)\dvol\ge2\La\int_M\psi e^{-2A}\dvol$. Finally $\psi v=e^{A+(n-1)\sigma}$, so $\psi v e^{2\sigma}\dvol_{g_B}=e^{A+\sigma}\dvol_{\hat g}$ and $\psi ve^{-2A}\dvol_{g_B}=e^{-(A+\sigma)}\dvol_{\hat g}$; integration over the fibres gives (\ref{main2}).
+
+\emph{(c)} Let $A$ be constant and $u>0$ any function on $B$. Multiply (\ref{perp}) by $u^2/v$ instead, and integrate by parts. With $U=\nabla\log u$ the terms with $\theta$ are at least $-\frac23|2U+\nabla\phi|^2$, and we obtain, with $c_n=4(n-1)/(n-2)$,
+\[\int_B\big(c_n|\nabla u|^2+\scal(g_B)u^2\big)\ \ge\ 2\La e^{-2A}\int_Bu^2+\int_Bu^2\,\mathcal Q,\qquad\mathcal Q=\begin{pmatrix}\frac43&-\half&\frac53\\-\half&\frac1m&-1\\\frac53&-1&c_n-\frac83\end{pmatrix}\]
+as a quadratic form in $(\nabla\phi,\nabla l,U)$. Its leading minors are positive; the determinants are $\frac49,\frac13,\frac49$ for $p=4,5,6$. So the first eigenvalue of $-c_n\Delta+\scal(g_B)$ is positive, and $u^{4/(n-2)}g_B$ has positive scalar curvature if $u$ is its first eigenfunction.\qed
+
+\paragraph{Localised planes.} On a domain $D\subset M$ with boundary, a union of fibres, the same computation gives the flux of $2\psi T$ through $\partial D$ as an additional term. If this flux tends to zero when $D$ exhausts the complement of the planes, and the average of $\scal(\hat g)$ in (\ref{main2}) is not positive, there is no de Sitter solution. Near an O-plane the first condition is a hypothesis on the solution. In the model in which all fields depend on one coordinate $x$, $\La=0$ and $F_{8-p}$ is the only flux, the flux of $\psi T$ goes to zero like $x^{1/2}$ at the edge $x=0$ of the region in which the metric exists. We do not claim that this holds in general.
+
+\section{Remark: sheared planes and the limits of trace arguments}\label{formal}
+Theorems \ref{T2} and \ref{T3} assume isometries along the planes. Without them, the integrated equations used so far are not sufficient. Andriot \cite[(3.42)--(3.44)]{open} gave an example for $p=6$: on a solvmanifold the flux equations, the dilaton equation, the four-dimensional Einstein equation and both traces of the internal Einstein equation, along and transverse to the planes, hold with $\La>0$; he concludes that every internal Einstein equation is needed, not only the traces. The following left-invariant fields do the same for $p=4,5,6$. Let $c>0$, $\La>0$ and
+\[\begin{gathered}P^2=c^2+2(p-3)\La,\qquad W^2=\frac{c\,(4\La+P^2-cP)}{P-c},\qquad\alpha=\frac{WP}c,\\(\lambda_x-\lambda_y)^2=\alpha^2-W^2-2(p-3)\La,\qquad\lambda_x+\lambda_y=\frac{\alpha^2-W^2-2p\La}\alpha .\end{gathered}\]
+Let $x,y,e$ be an orthonormal frame with $[x,y]=\alpha e$, $[y,e]=\lambda_xx$, $[e,x]=\lambda_yy$ and $z_1,z_2,z_3$ one of $T^3$. The planes lie along $e,z_{8-p},\dots,z_3$, and (with $z_1\cdots$ for wedge products)
+\[E_{6-p}=P\,z_1\cdots z_{6-p},\qquad E_{8-p}=W\,z_1\cdots z_{7-p}\,e,\qquad H=\pm c\;z_{7-p}\,x\,y,\qquad A=\phi=0 .\]
+Then $t=\alpha W+cP=4\La+P^2+W^2$ satisfies (\ref{BI}) and the first equation of (\ref{eq}); the second is the definition of $P$; the $H$ equation is $c\alpha=PW$, the other flux equations are trivial. For a unimodular frame $\Ric(e,e)=\half(\alpha^2-(\lambda_x-\lambda_y)^2)$ and $\Ric(x,x)+\Ric(y,y)=\alpha(\lambda_x+\lambda_y-\alpha)$; so the last two definitions are the traces of (\ref{Ein}) over $\Tpar$ and $\Tperp$. Since $\alpha^2-W^2-2(p-3)\La=8\La+(\alpha-W)^2+(P-c)^2$, one finds $(\lambda_x+\lambda_y)^2<(\lambda_x-\lambda_y)^2$, so the group is $SL(2,\RR)$, which has compact quotients, and the planes run along the orbits of a hyperbolic one-parameter group. They are not along an isometry: this is the shear $S\neq0$.
+
+\emph{This is not a solution.} In the direction $z_{7-p}$ the Einstein equation demands $\Ric=-(p-2)\La$, and the space has $0$. Such examples say only this: the Bianchi identities, the flux equations, the dilaton equation, the four-dimensional Einstein equation and the two traces do not exclude de Sitter if the planes may be sheared, with whatever weights they are combined, since $A$ and $\phi$ are constant. A proof has to use the trace-free Einstein equation, or geometry. They say nothing about planes along isometries. The fields above satisfy (\ref{tau}), as they must.
+
+\section{What is covered and what stays open}\label{open}
+One set of parallel sources, $\La>0$, $p=4,5,6$:
+
+\begin{center}\small\begin{tabular}{p{7.0cm}p{3.7cm}p{4.3cm}}\hline
+Setting & Sources & Excluded by\\\hline
+Group manifolds, constant fluxes, $A$, $\phi$ constant & smeared & \cite{GM}; $p=6$ computer-assisted\\
+Any metric, $A,\phi$ constant, $H\wedge F_{6-p}$ transverse or exact, closed transversal & smeared & Theorem \ref{T1}\\
+$p=4$, planes along one isometry, varying fields & smooth densities & \cite[Section 14]{GM}\\
+$p=5$, two commuting isometries, constant area, $A,\phi$ constant, pointwise parity & smeared & Theorem \ref{T2}\\
+$p=6$, three commuting isometries, varying fields & smooth densities & Theorem \ref{T3}\\\hline\end{tabular}\end{center}
+
+\noindent Proposition \ref{P4} is a necessary condition: it excludes only what violates the inequalities in (a) and (b), or a base without a metric of positive scalar curvature in (c). Open are, among other cases: general compact $M$, also with constant $A$ and $\phi$, if there is no closed transversal and no isometry along the planes; $H\wedge F_{6-p}$ with legs along the planes and not exact; $p=5$ with periods of $H(K_1,K_2,\cdot)$ and varying area, warp factor or dilaton; planes along spheres with $H$-flux on them; and localised planes in every case. So \emph{Conjecture~1 of \cite{open} is not proved here} beyond the settings of the table. Two source sets with different directions are a different question; for them smeared solutions exist, see \cite{two} and the references there.
+
+\paragraph{Earlier work.} The identities behind Theorem \ref{T1} and Proposition \ref{P4}(a) are due to Andriot and Bl{\aa}b\"ack \cite{AB} and Andriot \cite{newc}, as said above. For $p=6$ on group manifolds with $F_4=F_6=0$ the sign of the transverse part of $dF_2$ is in \cite[(3.29)]{open}. For localised planes along a factor or along the fibre of a circle bundle, with $F_{8-p}$ as the only flux in the second case, see \cite{BDJ}. We searched the papers that cite \cite{AB,newc,open,BDJ} and related ones, mostly by title and abstract, and found no statement on closed transversals, no version of Theorem \ref{T2}, and no version of Proposition \ref{P4}(b), (c). The search has gaps: some doctoral theses were not read, and some preprint servers were not searched.
+
+\section{Programs}
+Theorems \ref{T1} and \ref{T2} are proved by hand and use no program. Five short programs check formulas of the other sections. \texttt{identity.py} checks the pointwise form of the identity behind (\ref{main2}) in rational arithmetic for random metrics, connections and fields ($S=0$); \texttt{quadratic\_form.py} obtains (\ref{q}) and the determinants in (c) in a separate way. \texttt{duality\_a.py} checks (\ref{dual}) and the source coefficient in rational arithmetic at random data, \texttt{duality\_b.py} the RR part of (\ref{dual}) with separate code in floating point. \texttt{invariant\_fields.py} checks, in floating point, the fields of Section \ref{formal}, formula (\ref{Wal}) for random left-invariant metrics with shear, and (\ref{a}) on the known $AdS_4$ solution on $S^3\times S^3$. Each program has a control that must fail.
+
+\section*{Use of AI tools}
+AI tools were used for assistance: in finding and writing the proofs, in the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem{open} D.~Andriot, \emph{Open problems on classical de Sitter solutions}, Fortsch.\ Phys.\ 67 (2019) 1900026, \href{https://arxiv.org/abs/1902.10093}{arXiv:1902.10093}.
+\bibitem{AB} D.~Andriot and J.~Bl{\aa}b\"ack, \emph{Refining the boundaries of the classical de Sitter landscape}, JHEP 03 (2017) 102, with erratum, \href{https://arxiv.org/abs/1609.00385}{arXiv:1609.00385}.
+\bibitem{newc} D.~Andriot, \emph{New constraints on classical de Sitter: flirting with the swampland}, Fortsch.\ Phys.\ 67 (2019) 1800103, \href{https://arxiv.org/abs/1807.09698}{arXiv:1807.09698}.
+\bibitem{review} D.~Andriot, \emph{Dark energy from string theory: an introductory review}, \href{https://arxiv.org/abs/2603.25797}{arXiv:2603.25797}.
+\bibitem{GM} A.~Canli, \emph{There are no classical de Sitter solutions with parallel sources on group manifolds with constant fluxes, and no-go theorems in higher dimensions}, preprint, version 3.0 (2026), \url{https://github.com/arhancanli/quantavane-classical-de-sitter}.
+\bibitem{two} A.~Canli, \emph{De Sitter solutions of the smeared type II equations with two intersecting source sets}, preprint (2026), \url{https://github.com/arhancanli/quantavane-two-source-de-sitter}.
+\bibitem{GKP} S.~B.~Giddings, S.~Kachru and J.~Polchinski, \emph{Hierarchies from fluxes in string compactifications}, Phys.\ Rev.\ D 66 (2002) 106006, \href{https://arxiv.org/abs/hep-th/0105097}{hep-th/0105097}.
+\bibitem{BDJ} J.~Bl{\aa}b\"ack, U.~H.~Danielsson, D.~Junghans, T.~Van Riet, T.~Wrase and M.~Zagermann, \emph{Smeared versus localised sources in flux compactifications}, JHEP 12 (2010) 043, \href{https://arxiv.org/abs/1009.1877}{arXiv:1009.1877}.
+\bibitem{MN} J.~Maldacena and C.~Nu\~nez, \emph{Supergravity description of field theories on curved manifolds and a no go theorem}, Int.\ J.\ Mod.\ Phys.\ A 16 (2001) 822, \href{https://arxiv.org/abs/hep-th/0007018}{hep-th/0007018}.
+\bibitem{Su} D.~Sullivan, \emph{Cycles for the dynamical study of foliated manifolds and complex manifolds}, Invent.\ Math.\ 36 (1976) 225--255.
+\bibitem{Bu} T.~H.~Buscher, \emph{A symmetry of the string background field equations}, Phys.\ Lett.\ B 194 (1987) 59.
+\bibitem{BHO} E.~Bergshoeff, C.~Hull and T.~Ort\'in, \emph{Duality in the type-II superstring effective action}, Nucl.\ Phys.\ B 451 (1995) 547, \href{https://arxiv.org/abs/hep-th/9504081}{hep-th/9504081}.
+\bibitem{Ha} S.~F.~Hassan, \emph{T-duality, space-time spinors and R-R fields in curved backgrounds}, Nucl.\ Phys.\ B 568 (2000) 145, \href{https://arxiv.org/abs/hep-th/9907152}{hep-th/9907152}.
+\bibitem{BEM} P.~Bouwknegt, J.~Evslin and V.~Mathai, \emph{T-duality: topology change from $H$-flux}, Commun.\ Math.\ Phys.\ 249 (2004) 383, \href{https://arxiv.org/abs/hep-th/0306062}{hep-th/0306062}.
+\bibitem{Wa} P.~G.~Walczak, \emph{An integral formula for a Riemannian manifold with two orthogonal complementary distributions}, Colloq.\ Math.\ 58 (1990) 243--252.
+\bibitem{ON} B.~O'Neill, \emph{The fundamental equations of a submersion}, Michigan Math.\ J.\ 13 (1966) 459--469.
+\bibitem{SY} R.~Schoen and S.-T.~Yau, \emph{On the structure of manifolds with positive scalar curvature}, Manuscripta Math.\ 28 (1979) 159--183.
+\bibitem{GL} M.~Gromov and H.~B.~Lawson, \emph{Positive scalar curvature and the Dirac operator on complete Riemannian manifolds}, Publ.\ Math.\ IH\'ES 58 (1983) 83--196.
+\bibitem{Li} A.~Lichnerowicz, \emph{Spineurs harmoniques}, C.\ R.\ Acad.\ Sci.\ Paris 257 (1963) 7--9.
+\end{thebibliography}
+\end{document}
