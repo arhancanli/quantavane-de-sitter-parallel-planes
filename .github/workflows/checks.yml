@@ -43,3 +43,6 @@ jobs:
       - name: Left-invariant fields, floating point, controls inside
         run: |
           ./run_and_check.sh "RESULT invariant fields: all stated residuals below 1e-8, the controls fail" python3 invariant_fields.py
+      - name: Fields of Example 8, exact arithmetic, controls inside
+        run: |
+          ./run_and_check.sh "RESULT example 8: all equations hold exactly for p = 4 and p = 5, the controls fail" python3 example8.py
