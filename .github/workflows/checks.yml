@@ -52,3 +52,9 @@ jobs:
       - name: Traces, isometries and tori, exact arithmetic and floating point, controls inside
         run: |
           ./run_and_check.sh "RESULT tori: Lemma 14 and the dual formula hold exactly, error in (b) below 1e-7, the controls fail" python3 tori.py
+      - name: Fields that depend on one coordinate, two identities, floating point, controls inside
+        run: |
+          ./run_and_check.sh "RESULT onecoord: Lemmas 20 and 21 hold, all errors below 1e-9, the controls fail" python3 onecoord.py
+      - name: Fields between two singular ends, floating point, control inside
+        run: |
+          ./run_and_check.sh "RESULT ends: all equations hold between the ends, the slopes at the ends are not zero, the control fails" python3 ends.py
