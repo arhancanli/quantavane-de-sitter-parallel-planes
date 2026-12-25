@@ -1,16 +1,16 @@
 # Parallel orientifold planes and classical de Sitter space: conditions on a general compact manifold, and the role of the projection
 
-**Arhan Canli** (Quantavane). Preprint, version 3.0, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed, and not checked by anybody outside the project.
+**Arhan Canli** (Quantavane). Preprint, version 4.0, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed, and not checked by anybody outside the project.
 
-Can string theory give a universe that expands in an accelerated way already at the classical level? D. Andriot conjectured in 2019 ([arXiv 1902.10093](https://arxiv.org/abs/1902.10093), Conjecture 1) that the simplest set-ups, with one family of parallel orientifold planes (O*p*) and D-branes (D*p*), never do. The cases p = 4, 5, 6 are open for general compact internal spaces. This paper gives conditions that need neither a group manifold nor constant fluxes. Version 3.0 adds results on planes along orbits of isometries (p = 6), on products of three-manifolds (p = 4), and an integral identity for the shear of the planes.
+Can string theory give a universe that expands in an accelerated way already at the classical level? D. Andriot conjectured in 2019 ([arXiv 1902.10093](https://arxiv.org/abs/1902.10093), Conjecture 1) that the simplest set-ups, with one family of parallel orientifold planes (O*p*) and D-branes (D*p*), never do. The cases p = 4, 5, 6 are open for general compact internal spaces. This paper gives conditions that need neither a group manifold nor constant fluxes. Version 4.0 adds a theorem on O5-planes along orbits of isometries, a theorem on bundles of five-tori over the circle (p = 4, 5, 6), and a formula for the trace of the Ricci tensor over subspaces that contain the planes.
 
-**The conjecture is not proved here.** For general compact spaces and p = 4, 5, 6 it stays open.
+**The conjecture is not proved here.** For general compact spaces and p = 4, 5, 6 it stays open. The theorems are about smeared sources, that is, smooth source densities, and most of them assume a constant warp factor and a constant dilaton. Localised planes are not excluded.
 
 ## Results
 "Smeared" means that the densities of the sources are smooth functions. Λ > 0 is de Sitter. The planes lie along a distribution of rank p - 3 in the six-dimensional internal space M.
 
 1. **Theorem 1 (any internal metric).** Smeared planes, constant warp factor and dilaton, and H ∧ F_{6-p} transverse to the planes. If Λ > 0, then dF_{8-p} = τ vol_⊥ with |τ| ≥ (p+1) Λ e^{-φ-2A} at every point. So there is no such de Sitter solution if some closed (9-p)-manifold is transverse to the planes. This last conclusion also holds if H ∧ F_{6-p} is exact, for example if H = dB with a global B. Examples: products with the planes along one factor, and bundles with a section and the planes along the fibres.
-2. **Theorem 2 (p = 5).** Smeared O5-planes along two commuting isometries that span a constant area, constant warp factor and dilaton, all fields with the orientifold parity at every point: Λ ≤ 0. H-flux along the planes is allowed and may have periods.
+2. **Theorem 2 (p = 5).** Smeared O5-planes along two commuting isometries that span a constant area, constant warp factor and dilaton, all fields with the orientifold parity at every point: Λ ≤ 0. H-flux along the planes is allowed and may have periods. Theorem 13 contains this result and allows a varying area.
 3. **Theorem 3 (p = 6).** O6-planes along three commuting isometries that preserve all fields. Warp factor, dilaton, metric and fluxes may vary. The source densities are smooth, the D6-branes carry no world-volume flux, there are no other sources, and the density of the O6-planes is zero where F_2 has a component along the planes: Λ ≤ 0. This is in substance the T-dual of the known theorem for O3-planes.
 4. **Proposition 4 (a necessary condition).** For Λ > 0 the space transverse to the planes has positive scalar curvature on average, with a definite conformal factor if warp factor and dilaton vary (planes along the fibres of a Riemannian submersion, smooth densities). With a constant warp factor the base has a metric of positive scalar curvature.
 5. **Theorem 5 (p = 5, any metric and fluxes).** Smeared O5-planes, D5- and anti-D5-branes along one or several distributions, constant warp factor and dilaton. If Λ > 0, then F_1 is closed and has no zeros. So the first Betti number of M is at least one and M is a fibre bundle over the circle; there is no such solution on a simply connected M, for example S³ × S³ or CP³. M is the covering space on which the orientifold involution acts; about its quotient this says nothing. If the orientifold involution has a fixed point, all its fixed points lie in two fibres.
@@ -21,13 +21,16 @@ Can string theory give a universe that expands in an accelerated way already at 
 10. **Proposition 10.** Signs of the Ricci tensor along and across the planes. The first part is due to Andriot ([arXiv 1902.10093](https://arxiv.org/abs/1902.10093), (3.15) to (3.17)). For p = 6 the metric determines the planes.
 11. **Theorem 11 (p = 4, 5, 6).** An integral identity. A de Sitter solution needs planes that are sheared or negatively curved, or H-flux along them, by an amount of at least 4Λ on average. For p = 4 there is no de Sitter solution if the shear is semidefinite at every point. On group manifolds the identity is (4.29) of [arXiv 1609.00385](https://arxiv.org/abs/1609.00385) with its erratum. The opposite inequality for all solutions would be an equivalent form of the conjecture. So this is **not progress on the conjecture itself**.
 12. **Theorem 12 (p = 4, products).** Planes in one factor of a Riemannian product of two three-manifolds (a product metric), constant warp factor and dilaton, fluxes with the parity at every point: no de Sitter solution if no flux has mixed components, or if the planes follow an Anosov flow.
-13. **Remark.** Without isometries along the planes the flux equations and the traces of the Einstein equation are not enough: there are fields with sheared planes that satisfy all of them with Λ > 0. They are not solutions, because the trace-free Einstein equation fails.
+13. **Theorem 13 (p = 5, isometries along the planes).** Smeared O5-planes, D5- and anti-D5-branes, constant warp factor and dilaton, fluxes with the orientifold parity at every point. If the planes lie along two commuting isometries that preserve the fluxes, then Λ ≤ 0. The area of the orbits may vary, and H-flux along the planes is allowed. More generally, for Λ > 0 the planes are not the orbits of a connected group of isometries that preserve the fluxes.
+14. **Lemma 14.** (a) A formula for the trace of the Ricci tensor over any distribution, in terms of the numbers of legs of the fluxes; no parity is assumed. (b) For p = 5 and Λ > 0 the scalar curvature of the leaves of ker F_1, integrated over M, is at most -7Λ vol(M). This is a necessary condition and excludes nothing by itself.
+15. **Theorem 15 (p = 4, 5, 6, bundles of five-tori over the circle).** If the metric on the tori, the direction of the planes, the fluxes and the source densities depend on the coordinate of the circle only, with constant warp factor and dilaton and the parity at every point, then Λ ≤ 0. The metric on the tori and the monodromy are arbitrary, and the planes may turn. The proof for p = 5 uses the known rules of T-duality in one case.
+16. **Remark.** Without isometries along the planes the flux equations and the traces of the Einstein equation are not enough: there are fields with sheared planes that satisfy all of them with Λ > 0. They are not solutions, because the trace-free Einstein equation fails.
 
 ## What it does not say
 - Localised planes are not excluded in any case.
 - Theorem 1 says nothing if the planes have no closed transversal, for example for O4-planes along the Hopf circles of S³ in S³ × T³.
-- Theorem 2 does not cover a varying area, warp factor or dilaton. Theorem 3 does not cover planes along spheres. Theorem 9 covers them only if the spheres are orbits of isometries, for F_4 = 0, constant warp factor and dilaton, and without anti-D6-branes.
-- Theorems 9 and 12 use the orientifold parity at every point. For varying fields this is stronger than the orientifold projection.
+- Theorem 13 needs isometries along the planes that also preserve the fluxes, and it does not cover a varying warp factor or dilaton. Theorem 15 needs five commuting isometries that preserve all fields, and a constant warp factor and dilaton. Theorem 3 does not cover planes along spheres. Theorem 9 covers them only if the spheres are orbits of isometries, for F_4 = 0, constant warp factor and dilaton, and without anti-D6-branes.
+- Theorems 9, 12, 13 and 15 use the orientifold parity at every point. For varying fields this is stronger than the orientifold projection.
 - Theorem 12 covers only product metrics, and no anti-D4-branes.
 - Proposition 4 excludes nothing if the transverse curvature is positive.
 - Theorem 5 says nothing against bundles over the circle. Proposition 6 says nothing if F_2 or H is not exact.
@@ -39,12 +42,15 @@ Can string theory give a universe that expands in an accelerated way already at 
 - On group manifolds with constant fluxes Proposition 4(a) is due to Andriot ([arXiv 1807.09698](https://arxiv.org/abs/1807.09698), (3.11), (3.12)).
 - The lower bound on |F_1|² in Theorem 5 is (3.7) of [arXiv 1609.00385](https://arxiv.org/abs/1609.00385); the topological conclusion is what this paper adds. Proposition 6 follows from (3.33), (3.34) of [arXiv 1301.5647](https://arxiv.org/abs/1301.5647).
 - Theorem 11 is in substance (4.29) of [arXiv 1609.00385](https://arxiv.org/abs/1609.00385) with its erratum, written for arbitrary foliations. The equation behind Theorem 9(a) is that of the massive two-form of L. J. Romans (1986).
+- Theorem 13 without H-flux along the planes is contained in (4.30) of [arXiv 1609.00385](https://arxiv.org/abs/1609.00385) with its erratum. Lemma 14 uses the method of that paper for another subspace.
+- The rules of T-duality in the proof of Theorem 15 are due to T. H. Buscher, to E. Bergshoeff, C. Hull and T. Ortín, and to S. F. Hassan ([arXiv hep-th/9907152](https://arxiv.org/abs/hep-th/9907152)).
+- De Sitter solutions with localised O8-planes whose fields depend on one coordinate were found numerically by C. Córdova, G. B. De Luca and A. Tomasiello ([arXiv 1812.04147](https://arxiv.org/abs/1812.04147)). Theorem 15 says nothing about them.
 - An example of the kind of the Remark, for p = 6, is due to Andriot ([arXiv 1902.10093](https://arxiv.org/abs/1902.10093), (3.42) to (3.44)).
 - Group manifolds, and O4-planes along one isometry with varying fields: [quantavane-classical-de-sitter](https://github.com/arhancanli/quantavane-classical-de-sitter).
 - The search for earlier work has gaps, which the paper names.
 
 ## Programs
-Python 3.12; `invariant_fields.py`, `duality_b.py` and `leaves.py` need numpy. The others use only the standard library. They are short.
+Python 3.12; `invariant_fields.py`, `duality_b.py`, `leaves.py` and `tori.py` need numpy. The others use only the standard library. They are short.
 
 | program | what it checks |
 |---|---|
@@ -55,10 +61,13 @@ Python 3.12; `invariant_fields.py`, `duality_b.py` and `leaves.py` need numpy. T
 | `programs/invariant_fields.py` | the fields of the Remark, the curvature formula with shear, and a known anti-de Sitter solution, floating point, controls inside |
 | `programs/example8.py` | every component of every equation for the fields of Example 8, exact arithmetic, and the list of the components without the orientifold parity; controls inside |
 | `programs/leaves.py` | formulas in Theorems 9 and 11: curvature along sheared planes, the identity on random fluxes and on three complete solutions, and the inequality in the proof of Theorem 9; floating point, controls inside |
+| `programs/tori.py` | Lemma 14 for random fluxes and random directions, rational arithmetic; the formula behind Theorem 13 on a bundle with varying area, floating point; the T-duality step of Theorem 15, computed from the equations for p = 5, rational arithmetic; controls inside |
 
-Theorems 1, 2, 5, 9, 11, 12 and Propositions 6, 7, 10 are proved by hand and use no program.
+Theorems 1, 2, 5, 9, 11, 12, 13, 15, Lemma 14 and Propositions 6, 7, 10 are proved by hand and use no program.
 
 ## Changes
+**4.0:** added Theorem 13, Lemma 14, Theorem 15 and the program `tori.py`. Theorem 2 keeps its number, text and proof and is now a special case of Theorem 13. The table and the list of open cases were adjusted. Statements 1 to 12 keep their numbers and their content.
+
 **3.0:** added Theorems 9, 11, 12, Proposition 10, the program `leaves.py` and the paragraph "What is not shown". Statements 1 to 8 keep their numbers and their content.
 
 **2.0:** added: Theorem 5, Propositions 6 and 7, Example 8 with the section "What the projection does", and the program `example8.py`. Theorems 1 to 3 and Proposition 4 keep their numbers. In Theorem 1(c) the case p = 5 with first Betti number zero was replaced by a reference to Theorem 5, which is stronger. Title and abstract were adjusted.
