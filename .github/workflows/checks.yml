@@ -58,3 +58,6 @@ jobs:
       - name: Fields between two singular ends, floating point, control inside
         run: |
           ./run_and_check.sh "RESULT ends: all equations hold between the ends, the slopes at the ends are not zero, the control fails" python3 ends.py
+      - name: Fields of Example 24, two known solutions, the inequality of Theorem 22, floating point, controls inside
+        run: |
+          ./run_and_check.sh "RESULT example 24: all equations hold but the stated components, X + 2Y is positive, the controls fail" python3 example24.py
