@@ -2,7 +2,7 @@
 (a) Lemma 14 at random fluxes, several plane directions that are not adapted to F, varying A and phi; exact arithmetic.
 (b) The formula for lap(log|xi| - log rho) in the proof of Theorem 13, on a T^2 bundle with varying area and curvature
     that depends on four coordinates; the Ricci tensor comes from finite differences of the metric.
-(c) Theorem 15, p = 5, last case: lap f from the p = 5 equations on slices T^5 against the right-hand side
+(c) A T-duality along one isometry (used for Theorem 15 in version 4.0, no longer needed): lap f from the p = 5 equations on slices T^5 against the right-hand side
     of Lemma 14 for the T-dual p = 4 fields; exact arithmetic. This tests the duality rules with sources."""
 import itertools as it, math, random
 from fractions import Fraction as Q
