@@ -46,3 +46,6 @@ jobs:
       - name: Fields of Example 8, exact arithmetic, controls inside
         run: |
           ./run_and_check.sh "RESULT example 8: all equations hold exactly for p = 4 and p = 5, the controls fail" python3 example8.py
+      - name: Leaves, shear and orbits, floating point, controls inside
+        run: |
+          ./run_and_check.sh "RESULT leaves: all residuals below 1e-9, X + 2Y is positive, the controls fail" python3 leaves.py
