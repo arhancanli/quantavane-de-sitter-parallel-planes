@@ -1,8 +1,8 @@
 # Parallel orientifold planes and classical de Sitter space: conditions on a general compact manifold, and the role of the projection
 
-**Arhan Canli** (Quantavane). Preprint, version 2.0, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed, and not checked by anybody outside the project.
+**Arhan Canli** (Quantavane). Preprint, version 3.0, 25 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed, and not checked by anybody outside the project.
 
-Can string theory give a universe that expands in an accelerated way already at the classical level? D. Andriot conjectured in 2019 ([arXiv 1902.10093](https://arxiv.org/abs/1902.10093), Conjecture 1) that the simplest set-ups, with one family of parallel orientifold planes (O*p*) and D-branes (D*p*), never do. The cases p = 4, 5, 6 are open for general compact internal spaces. This paper gives conditions that need neither a group manifold nor constant fluxes.
+Can string theory give a universe that expands in an accelerated way already at the classical level? D. Andriot conjectured in 2019 ([arXiv 1902.10093](https://arxiv.org/abs/1902.10093), Conjecture 1) that the simplest set-ups, with one family of parallel orientifold planes (O*p*) and D-branes (D*p*), never do. The cases p = 4, 5, 6 are open for general compact internal spaces. This paper gives conditions that need neither a group manifold nor constant fluxes. Version 3.0 adds results on planes along orbits of isometries (p = 6), on products of three-manifolds (p = 4), and an integral identity for the shear of the planes.
 
 **The conjecture is not proved here.** For general compact spaces and p = 4, 5, 6 it stays open.
 
@@ -17,12 +17,18 @@ Can string theory give a universe that expands in an accelerated way already at 
 6. **Proposition 6 (p = 4, varying fields).** If M has an orientifold involution with a fixed point, the source densities are smooth, and F_2 and H are both exact, then Λ = 0. This is a consequence of a formula of F. F. Gautason, D. Junghans and M. Zagermann.
 7. **Proposition 7.** If all fluxes have the orientifold parity at every point, a de Sitter solution as in Theorem 1 satisfies |C|² ≥ 4(p+1) Λ e^{-2A} at every point, where C measures how far the directions transverse to the planes are from being integrable.
 8. **Example 8 (what the projection does).** If one component of H is allowed to violate the orientifold projection, there are explicit fields that solve all smeared equations with Λ > 0 and one distribution of planes, for p = 4 and for p = 5. They are not solutions with orientifold planes, so they are not physical, and they are **not a counterexample to the conjecture**, whose setting includes the projection. They show that a proof of the conjecture for p = 4 or p = 5 has to use the projection. For p = 5 the fields are left-invariant on a group manifold; this does not contradict the theorem in [quantavane-classical-de-sitter](https://github.com/arhancanli/quantavane-classical-de-sitter), which assumes the projection.
-9. **Remark.** Without isometries along the planes the flux equations and the traces of the Einstein equation are not enough: there are fields with sheared planes that satisfy all of them with Λ > 0. They are not solutions, because the trace-free Einstein equation fails.
+9. **Theorem 9 (p = 6, F_4 = 0).** Smeared O6-planes and D6-branes, constant warp factor and dilaton, fluxes with the orientifold parity at every point, Λ > 0. Then F_6 = 0, and the metric, Λ and |F_0| determine the planes, their density and, up to signs, H and F_2. The planes are not the orbits of a connected group of isometries. This excludes orbits that are three-spheres, round or squashed, with a size that varies, also with H-flux on them; no symmetry of the fluxes is assumed. For left-invariant metrics on group manifolds constant fluxes follow and need not be assumed.
+10. **Proposition 10.** Signs of the Ricci tensor along and across the planes. The first part is due to Andriot ([arXiv 1902.10093](https://arxiv.org/abs/1902.10093), (3.15) to (3.17)). For p = 6 the metric determines the planes.
+11. **Theorem 11 (p = 4, 5, 6).** An integral identity. A de Sitter solution needs planes that are sheared or negatively curved, or H-flux along them, by an amount of at least 4Λ on average. For p = 4 there is no de Sitter solution if the shear is semidefinite at every point. On group manifolds the identity is (4.29) of [arXiv 1609.00385](https://arxiv.org/abs/1609.00385) with its erratum. The opposite inequality for all solutions would be an equivalent form of the conjecture. So this is **not progress on the conjecture itself**.
+12. **Theorem 12 (p = 4, products).** Planes in one factor of a Riemannian product of two three-manifolds (a product metric), constant warp factor and dilaton, fluxes with the parity at every point: no de Sitter solution if no flux has mixed components, or if the planes follow an Anosov flow.
+13. **Remark.** Without isometries along the planes the flux equations and the traces of the Einstein equation are not enough: there are fields with sheared planes that satisfy all of them with Λ > 0. They are not solutions, because the trace-free Einstein equation fails.
 
 ## What it does not say
 - Localised planes are not excluded in any case.
 - Theorem 1 says nothing if the planes have no closed transversal, for example for O4-planes along the Hopf circles of S³ in S³ × T³.
-- Theorem 2 does not cover a varying area, warp factor or dilaton. Theorem 3 does not cover planes along spheres.
+- Theorem 2 does not cover a varying area, warp factor or dilaton. Theorem 3 does not cover planes along spheres. Theorem 9 covers them only if the spheres are orbits of isometries, for F_4 = 0, constant warp factor and dilaton, and without anti-D6-branes.
+- Theorems 9 and 12 use the orientifold parity at every point. For varying fields this is stronger than the orientifold projection.
+- Theorem 12 covers only product metrics, and no anti-D4-branes.
 - Proposition 4 excludes nothing if the transverse curvature is positive.
 - Theorem 5 says nothing against bundles over the circle. Proposition 6 says nothing if F_2 or H is not exact.
 - Stability and flux quantisation of the fields of Example 8 were not examined.
@@ -32,12 +38,13 @@ Can string theory give a universe that expands in an accelerated way already at 
 - The estimate behind Theorem 1 is a pointwise form of a result of D. Andriot and J. Blåbäck ([arXiv 1609.00385](https://arxiv.org/abs/1609.00385), (4.3) to (4.6)). They also exclude product metrics, with a warp factor, and mention the integration over the transverse space (footnote 4). The topological conclusion for any metric is what this paper adds.
 - On group manifolds with constant fluxes Proposition 4(a) is due to Andriot ([arXiv 1807.09698](https://arxiv.org/abs/1807.09698), (3.11), (3.12)).
 - The lower bound on |F_1|² in Theorem 5 is (3.7) of [arXiv 1609.00385](https://arxiv.org/abs/1609.00385); the topological conclusion is what this paper adds. Proposition 6 follows from (3.33), (3.34) of [arXiv 1301.5647](https://arxiv.org/abs/1301.5647).
+- Theorem 11 is in substance (4.29) of [arXiv 1609.00385](https://arxiv.org/abs/1609.00385) with its erratum, written for arbitrary foliations. The equation behind Theorem 9(a) is that of the massive two-form of L. J. Romans (1986).
 - An example of the kind of the Remark, for p = 6, is due to Andriot ([arXiv 1902.10093](https://arxiv.org/abs/1902.10093), (3.42) to (3.44)).
 - Group manifolds, and O4-planes along one isometry with varying fields: [quantavane-classical-de-sitter](https://github.com/arhancanli/quantavane-classical-de-sitter).
 - The search for earlier work has gaps, which the paper names.
 
 ## Programs
-Python 3.12; `invariant_fields.py` and `duality_b.py` need numpy. The others use only the standard library. They are short.
+Python 3.12; `invariant_fields.py`, `duality_b.py` and `leaves.py` need numpy. The others use only the standard library. They are short.
 
 | program | what it checks |
 |---|---|
@@ -47,11 +54,14 @@ Python 3.12; `invariant_fields.py` and `duality_b.py` need numpy. The others use
 | `programs/duality_b.py` | the part with the RR fields, separate code, floating point, control inside |
 | `programs/invariant_fields.py` | the fields of the Remark, the curvature formula with shear, and a known anti-de Sitter solution, floating point, controls inside |
 | `programs/example8.py` | every component of every equation for the fields of Example 8, exact arithmetic, and the list of the components without the orientifold parity; controls inside |
+| `programs/leaves.py` | formulas in Theorems 9 and 11: curvature along sheared planes, the identity on random fluxes and on three complete solutions, and the inequality in the proof of Theorem 9; floating point, controls inside |
 
-Theorems 1, 2, 5 and Propositions 6, 7 are proved by hand and use no program.
+Theorems 1, 2, 5, 9, 11, 12 and Propositions 6, 7, 10 are proved by hand and use no program.
 
-## Changes since version 1.0
-Added: Theorem 5, Propositions 6 and 7, Example 8 with the section "What the projection does", and the program `example8.py`. Theorems 1 to 3 and Proposition 4 keep their numbers. In Theorem 1(c) the case p = 5 with first Betti number zero was replaced by a reference to Theorem 5, which is stronger. Title and abstract were adjusted.
+## Changes
+**3.0:** added Theorems 9, 11, 12, Proposition 10, the program `leaves.py` and the paragraph "What is not shown". Statements 1 to 8 keep their numbers and their content.
+
+**2.0:** added: Theorem 5, Propositions 6 and 7, Example 8 with the section "What the projection does", and the program `example8.py`. Theorems 1 to 3 and Proposition 4 keep their numbers. In Theorem 1(c) the case p = 5 with first Betti number zero was replaced by a reference to Theorem 5, which is stronger. Title and abstract were adjusted.
 
 ## AI tools
 AI tools were used for assistance in finding and writing the proofs, in the programs, the literature search, the checks and the text. The author takes responsibility for the content.
